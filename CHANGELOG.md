@@ -1,5 +1,57 @@
 # Changelog
 
+## [7.1.0](https://github.com/xinruxiaomeng-ops/REA/compare/rea-agents-7.0.0...rea-agents-7.1.0) (2026-11-30)
+
+
+### Bug Fixes
+
+* **android-ota:** report bytes beyond the declared payload ([#15113](https://github.com/xinruxiaomeng-ops/REA/issues/15113)) ([18dfe17](https://github.com/xinruxiaomeng-ops/REA/commit/18dfe174253e20dff692f6cc89c2f97d4c31417d))
+* **artifacts:** distinguish content from containment changes ([#15165](https://github.com/xinruxiaomeng-ops/REA/issues/15165)) ([784c3df](https://github.com/xinruxiaomeng-ops/REA/commit/784c3df92566aa72579226720fcec1beaef8ec8e))
+* **artifacts:** read Ogg Opus channel mapping tables ([#14975](https://github.com/xinruxiaomeng-ops/REA/issues/14975)) ([0fd18df](https://github.com/xinruxiaomeng-ops/REA/commit/0fd18dfc951d34f753f285b5a9361237b8b2efb7))
+* **artifacts:** report macOS package bundle release versions ([#14860](https://github.com/xinruxiaomeng-ops/REA/issues/14860)) ([e18ed55](https://github.com/xinruxiaomeng-ops/REA/commit/e18ed55bac14191010efe91ba61489cab1d2ba55))
+* **bflt:** retain complete text when data is truncated ([#15160](https://github.com/xinruxiaomeng-ops/REA/issues/15160)) ([309712c](https://github.com/xinruxiaomeng-ops/REA/commit/309712cd0fe07ca0208974bd87a36d19d8b574a2))
+* **doctor:** omit package-runner cache shims from installations ([#15059](https://github.com/xinruxiaomeng-ops/REA/issues/15059)) ([66ed787](https://github.com/xinruxiaomeng-ops/REA/commit/66ed78735aab6490dd034b541b12d4d167ad47f8))
+* **iso9660:** read a directory record whose identifier padding byte is not zero ([#15020](https://github.com/xinruxiaomeng-ops/REA/issues/15020)) ([72b74f0](https://github.com/xinruxiaomeng-ops/REA/commit/72b74f090f3cfc78fc3a911609d3ab15456e127a))
+* **iso9660:** read a directory record's data length from its little-endian half ([#14801](https://github.com/xinruxiaomeng-ops/REA/issues/14801)) ([244147a](https://github.com/xinruxiaomeng-ops/REA/commit/244147a2a015961273b62853cc840e5cfa5b74b7))
+* **json:** classify JSON input heap headroom and string-ceiling refusals ([#14949](https://github.com/xinruxiaomeng-ops/REA/issues/14949)) ([6c7dffc](https://github.com/xinruxiaomeng-ops/REA/commit/6c7dffc59b970fcfae023af3171d92ee0ac50f94))
+* **limits:** report details.limit for pyc budget refusals ([#14386](https://github.com/xinruxiaomeng-ops/REA/issues/14386)) ([52b3358](https://github.com/xinruxiaomeng-ops/REA/commit/52b3358f7e9abb8d2655b0bc66ed35c5fc539842))
+* **macos-pkg:** retain cpio hard-link contents ([#15157](https://github.com/xinruxiaomeng-ops/REA/issues/15157)) ([76cb664](https://github.com/xinruxiaomeng-ops/REA/commit/76cb6645be39cf3844f7a8bb4568b02d8a713595))
+* **native:** keep inspect_macho usable when dyld_info rejects the chained-fixups seg_count ([#15147](https://github.com/xinruxiaomeng-ops/REA/issues/15147)) ([c552392](https://github.com/xinruxiaomeng-ops/REA/commit/c5523922480e7a9e13c7a4732a45e22ed656d2f5))
+* **setup:** name the detected host when Hopper setup does not apply ([#14449](https://github.com/xinruxiaomeng-ops/REA/issues/14449)) ([57d817c](https://github.com/xinruxiaomeng-ops/REA/commit/57d817cca3a3d7dbfd6f76d7046dec782476739f))
+* **ubi:** bound smaller-grid probe memoization ([#15168](https://github.com/xinruxiaomeng-ops/REA/issues/15168)) ([9ab90fd](https://github.com/xinruxiaomeng-ops/REA/commit/9ab90fd7f0bea8090f0e35ce0518abdfca00d9be))
+* **windows:** report the ACE count a private DACL check observed ([#14450](https://github.com/xinruxiaomeng-ops/REA/issues/14450)) ([0985a6b](https://github.com/xinruxiaomeng-ops/REA/commit/0985a6b053ae65932cf718040bd3b660a7a75bd5))
+
+
+### Performance Improvements
+
+* **ci:** summarize coverage on qualification shards ([#15145](https://github.com/xinruxiaomeng-ops/REA/issues/15145)) ([4446a71](https://github.com/xinruxiaomeng-ops/REA/commit/4446a71d705d840c4d4cf2a1a864e200d02ff520))
+
+
+### Code Refactoring
+
+* **artifacts:** share audit log reader lifecycle ([#15148](https://github.com/xinruxiaomeng-ops/REA/issues/15148)) ([09a6374](https://github.com/xinruxiaomeng-ops/REA/commit/09a6374afefa7cde2cbb8609a89661de4114977e))
+* **artifacts:** share GPU and media asset layout rules ([#15150](https://github.com/xinruxiaomeng-ops/REA/issues/15150)) ([c83031b](https://github.com/xinruxiaomeng-ops/REA/commit/c83031bac5f0a25306d702ee4219d697e226c240))
+* **audit:** share byte framing for offline audit logs ([#15162](https://github.com/xinruxiaomeng-ops/REA/issues/15162)) ([40014da](https://github.com/xinruxiaomeng-ops/REA/commit/40014da6e8d1264ac1cedc8ea2ebe03e7d7849d1))
+* **desktop:** share completed command answer recovery ([#15156](https://github.com/xinruxiaomeng-ops/REA/issues/15156)) ([e6a39f8](https://github.com/xinruxiaomeng-ops/REA/commit/e6a39f815a0854b25b7cd99c2935ba29312f802c))
+* **domain:** reuse graph projection and validation helpers ([#15173](https://github.com/xinruxiaomeng-ops/REA/issues/15173)) ([5a213e4](https://github.com/xinruxiaomeng-ops/REA/commit/5a213e43cac104918ce22f322121d6af4de77627))
+* **evidence:** reuse observed file reports for binary metadata ([#15161](https://github.com/xinruxiaomeng-ops/REA/issues/15161)) ([546f94f](https://github.com/xinruxiaomeng-ops/REA/commit/546f94f76678879c088e1779784a3c389ff2bcd1))
+* **packages:** share package inspection budget contracts ([#15158](https://github.com/xinruxiaomeng-ops/REA/issues/15158)) ([18f1086](https://github.com/xinruxiaomeng-ops/REA/commit/18f108675693ffe0f0be609de8041a803a1f5602))
+* **views:** share page byte reservations ([#15152](https://github.com/xinruxiaomeng-ops/REA/issues/15152)) ([f54b140](https://github.com/xinruxiaomeng-ops/REA/commit/f54b1406c08fede0bca3fa13a5fe39285aaff806))
+
+
+### Documentation
+
+* **setup:** explain one-off CLI use without MCP registration ([#14973](https://github.com/xinruxiaomeng-ops/REA/issues/14973)) ([5e51d46](https://github.com/xinruxiaomeng-ops/REA/commit/5e51d46a31ae3b6612ca4570c5737b6977168a32))
+
+
+### Tests
+
+* **asar:** verify cleanup on the original file handle ([#15155](https://github.com/xinruxiaomeng-ops/REA/issues/15155)) ([4ccc685](https://github.com/xinruxiaomeng-ops/REA/commit/4ccc685dd5ed028bc625fdd8760539ce5a492d8d))
+* **beam:** reuse the CLI Evidence reader ([#15171](https://github.com/xinruxiaomeng-ops/REA/issues/15171)) ([9732225](https://github.com/xinruxiaomeng-ops/REA/commit/97322254dd95fee5dbfb72c2cf65de61ee2e282c))
+* **ghidra:** wait for each fixture spawn before expiring startup ([#15172](https://github.com/xinruxiaomeng-ops/REA/issues/15172)) ([112aac7](https://github.com/xinruxiaomeng-ops/REA/commit/112aac745bd49411922908ffbb8364769b6a2c83))
+* **mcp:** share listed tool calls across view suites ([#15149](https://github.com/xinruxiaomeng-ops/REA/issues/15149)) ([e72779b](https://github.com/xinruxiaomeng-ops/REA/commit/e72779bb268a75445a3569717ef5a201d2082614))
+* **oci:** share descriptor budget refusal assertions ([#15159](https://github.com/xinruxiaomeng-ops/REA/issues/15159)) ([39fa511](https://github.com/xinruxiaomeng-ops/REA/commit/39fa51184d595336dd1e8dcd9e78fd1076dc6565))
+
 ## [7.0.0](https://github.com/morluto/rea/compare/rea-agents-6.10.1...rea-agents-7.0.0) (2026-11-30)
 
 ### Highlights
